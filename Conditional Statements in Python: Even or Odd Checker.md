@@ -21,8 +21,9 @@ else:
 ```
 
 ## Output
+```
 Enter a number: 10
 Even number
-
+```
 ## Result
 Thus, the Python program to check whether the given number is even or odd using if...else statements was executed successfully.
